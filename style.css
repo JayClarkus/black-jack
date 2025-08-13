@@ -1,0 +1,111 @@
+body {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 24px;
+	text-align: center;
+	background-color: #35654d;
+	font-weight: bold;
+	margin: 25px;
+}
+
+button {
+	background-color: #C5B358;
+	color: #F3F0DFFF;
+	border: 3px solid #0D1A13FF;
+	border-color: black;
+	box-shadow: 5px 5px 10px #0D1A13FF;
+	font-weight: bold;
+	border-radius: 25px;
+	
+	color: #F3F0DFFF;
+	text-shadow:
+		-2px -2px 0 black,
+		2px -2px 0 black,
+		-2px 2px 0 black,
+		2px 2px 0 black;
+}
+
+button:hover {
+	background-color: #918441FF;
+	box-shadow: 5px 5px 10px #0D1A13FF;
+}
+
+#dealer-cards img{
+	height: 175px;
+	width: 125px;
+	margin: 5px;
+	box-shadow: 5px 5px 10px rgba(0, 0, 0, 1);
+}
+
+#player-cards img{
+	height: 175px;
+	width: 125px;
+	margin: 5px;
+	box-shadow: 5px 5px 10px rgba(0, 0, 0, 1);
+}
+
+#hit {
+	height: 50px;
+	width: 150px;
+	margin: 5px;
+	font-size: 20px;
+}
+
+#stand {
+	height: 50px;
+	width: 150px;
+	margin: 5px;
+	font-size: 20px;
+}
+
+#results {
+	margin: 25px;
+	font-size: 64px;
+	color: #F3F0DFFF;
+	text-shadow:
+		-4px -4px 0 #284C3AFF,
+		4px -4px 0 #284C3AFF,
+		-4px 4px 0 #284C3AFF,
+		4px 4px 0 #284C3AFF,
+		6px 6px 12px black;
+}
+
+#replay {
+	height: 50px;
+	width: 150px;
+	margin: 5px;
+	font-size: 20px;
+}
+
+#logo {
+	height: 360px;
+	width: 360px;
+}
+
+#board {
+	background-color: #284C3AFF;
+	padding-top: 5px;
+  	padding-bottom: 30px;
+}
+
+.header {
+	color: #F3F0DFFF;
+	text-shadow:
+		-3px -3px 0 #0D1A13FF,
+		3px -3px 0 #0D1A13FF,
+		-3px 3px 0 #0D1A13FF,
+		3px 3px 0 #0D1A13FF;
+	
+}
+
+.ion-page {
+  left: 0;
+  right: 0;
+  top: 0 !important;
+  bottom: 0;
+  display: flex;
+  position: absolute;
+  flex-direction: column;
+  justify-content: space-between;
+  contain: layout size style;
+  overflow: hidden;
+}

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>Black Jack</title>
+		<link rel="stylesheet" href="style.css">
+		<script src="i-wish-this-was-in-java.js"></script>
+	</head>
+	<body>
+		<img id="logo" src="./logo.png">
+		
+		<div id="board">
+		
+			<h2 class="header">Dealer: <span id="dealer-sum"></span></h2>
+			<div id="dealer-cards">
+				<img id="hidden" src="./cards/BACK.png">
+			</div>
+
+			<br>
+
+			<h2 class="header">Your Hand: <span id="player-sum"></span></h2>
+			<div id="player-cards">
+			</div>
+			
+		</div>
+
+		<br>
+
+		<button id="hit">Hit</button>
+		<button id="stand">Stand</button>
+		<p id="results"></p>
+		<div id="restart"></div>
+	</body>
+</html>
